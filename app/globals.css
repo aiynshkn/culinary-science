@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+/* Your design colours and fonts.
+   Each --color-xxx becomes a Tailwind class: bg-sage, text-cream, border-ink, etc. */
+@theme {
+  --color-sage: #63786c;
+  --color-sage-light: #87968b;
+  --color-cream: #eae8e2;
+  --color-offwhite: #fffaf6;
+  --color-ink: #555555;
+  --color-overlay: #6a6a6a;
+
+  --font-sans: var(--font-poppins);
+  --font-serif: var(--font-gilda);
+}
+
+body {
+  background: #d9ddd9;
+}
